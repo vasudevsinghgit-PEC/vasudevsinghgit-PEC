@@ -1,100 +1,85 @@
+# Vasudev Singh
 
-<div align="center">
+### B.Tech Computer Science & Engineering Student | Technology Enthusiast
 
-# Hi, I'm Vasudev Singh 👋
+**Punjab Engineering College (PEC), Chandigarh**
 
-### B.Tech CSE Student • Programming Enthusiast • Exploring Technology
-B.Tech Computer Science and Engineering student at **Punjab Engineering College (PEC), Chandigarh**.
-
-I’m building my programming fundamentals through practical Python projects and learning how to collaborate with the developer community.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-</div>
+Building a strong foundation in computer science, exploring programming technologies, and developing practical solutions through continuous learning.
 
 ---
 
-## 👨‍💻 About Me
+### ABOUT ME
 
-- 🎓 Studying **Computer Science and Engineering** at PEC, Chandigarh.
-- 🐍 Currently building projects with **Python**.
-- 🧠 Practising functions, recursion, data structures, loops, exception handling, and OOP.
-- 🛠️ Tools I use: **VS Code, PyCharm, Git, and GitHub**.
-- 🌱 Working toward contributing to open-source projects and improving through hands-on practice.
+I'm a Computer Science and Engineering student interested in understanding how technology works and how software solutions are built.
 
-## 🧰 Tech Stack
-
-| Area | Tools / Skills |
-|---|---|
-| Language | Python |
-| Concepts | Functions, recursion, lists, tuples, dictionaries, loops, exception handling, OOP |
-| Editors | VS Code, PyCharm |
-| Version control | Git, GitHub |
-
-## 🚀 Projects
-
-> Add each project repository link after you upload the corresponding code.
-
-### 🧮 Python Calculator
-A Python calculator project for practising functions and arithmetic operations.
-
-**Tech:** Python · **Repository:** [Add link](https://github.com/YOUR-GITHUB-USERNAME)
-
-### 🔐 Caesar Cipher
-A text-encoding project based on the Caesar cipher.
-
-**Tech:** Python · **Repository:** [Add link](https://github.com/YOUR-GITHUB-USERNAME)
-
-### 🎯 Hangman Game
-A word-guessing game built as a Python practice project.
-
-**Tech:** Python · **Repository:** [Add link](https://github.com/YOUR-GITHUB-USERNAME)
-
-### 🔑 Password Generator
-A Python project for generating passwords.
-
-**Tech:** Python · **Repository:** [Add link](https://github.com/YOUR-GITHUB-USERNAME)
-
-### 🏆 Secret Auction Program
-A bidding program that collects bids and identifies the highest bidder.
-
-**Tech:** Python · **Repository:** [Add link](https://github.com/YOUR-GITHUB-USERNAME)
-
-## 🎯 Current Goals
-
-- Strengthen Python and problem-solving fundamentals.
-- Learn to write clean, readable, well-documented code.
-- Use Git and GitHub consistently to track project progress.
-- Make my first meaningful open-source contributions.
-
-## 📫 Connect
-
-- **Email:** vasudevsingh.bt26cse@pec.edu.in
-- **Location:** Mohali, Punjab, India
-- **GitHub:** [YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)
+- 🎓 Pursuing B.Tech in Computer Science & Engineering at PEC.
+- 💻 Exploring programming with Python and C++.
+- 🧩 Learning Data Structures and Algorithms.
+- 🌐 Exploring web technologies and database management.
+- 🚀 Building projects to develop practical experience.
+- 📚 Focused on continuous learning and problem-solving.
 
 ---
 
-<div align="center">
+### TECHNOLOGIES & TOOLS
 
-*Learning by building, one project at a time.*
+**Programming Languages**
 
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+**Web Technologies**
 
-<!--
-**vasudevsinghgit-PEC/vasudevsinghgit-PEC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-Here are some ideas to get you started:
+**Database & Development Tools**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+### FEATURED PROJECT
+
+#### FreshKart — Digital Commerce Platform
+
+A modern e-commerce web application designed to provide a convenient online shopping experience with an integrated administration panel.
+
+**Key Features**
+- Customer shopping interface
+- Product and category management
+- Shopping cart and checkout
+- Order management system
+- Cash on Delivery and demo online payment
+
+**Technology:** PHP · MySQL · HTML · CSS · JavaScript
+
+🔗 **[Explore FreshKart Repository](https://github.com/vasudevsinghgit-PEC/FreshKart)**
+
+---
+
+### CURRENT LEARNING JOURNEY
+
+- Strengthening programming fundamentals.
+- Improving logical thinking and problem-solving.
+- Understanding Data Structures and Algorithms.
+- Exploring database design and web technologies.
+- Developing projects and gaining hands-on experience.
+
+---
+
+### CONNECT
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vasudevsinghgit-PEC)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasudev-singh-9022b4458/)
+
+---
+
+<p align="center">
+  <i>Learning with curiosity. Building with purpose. Growing through experience.</i>
+</p>
