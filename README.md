@@ -52,7 +52,7 @@ I'm a Computer Science and Engineering student with a keen interest in technolog
 
 ### FreshKart — Digital Commerce Platform
 
-A modern e-commerce web application featuring a customer shopping experience and an integrated administration panel.
+An e-commerce web application developed as a hands-on learning project, featuring a customer shopping experience and an administration panel.
 
 **Key Features**
 - Customer shopping interface
@@ -61,7 +61,9 @@ A modern e-commerce web application featuring a customer shopping experience and
 - Order management
 - Cash on Delivery and demo online payment
 
-**Built with:** PHP, MySQL, HTML, CSS and JavaScript.
+**Technology Stack:** PHP, MySQL, HTML, CSS and JavaScript.
+
+**Development Approach:** Built through hands-on experimentation, AI-assisted coding, debugging and iterative improvements. This project is helping me gain practical exposure to web development and understand how different technologies work together.
 
 🔗 [View FreshKart Repository](https://github.com/vasudevsinghgit-PEC/FreshKart)
 
