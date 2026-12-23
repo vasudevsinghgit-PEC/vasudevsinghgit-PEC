@@ -1,27 +1,31 @@
-# Vasudev Singh
+ <div align="center">
 
-### B.Tech Computer Science & Engineering Student | Technology Enthusiast
+# VASUDEV SINGH
+
+### Technology Enthusiast • B.Tech CSE Student • Problem Solver
 
 **Punjab Engineering College (PEC), Chandigarh**
 
-Building a strong foundation in computer science, exploring programming technologies, and developing practical solutions through continuous learning.
+*Exploring technology, strengthening fundamentals, and turning ideas into practical projects.*
+
+</div>
 
 ---
 
-### ABOUT ME
+## ABOUT ME
 
-I'm a Computer Science and Engineering student interested in understanding how technology works and how software solutions are built.
+I'm a Computer Science and Engineering student with a keen interest in technology, programming, and problem-solving.
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering at PEC.
-- 💻 Exploring programming with Python and C++.
-- 🧩 Learning Data Structures and Algorithms.
-- 🌐 Exploring web technologies and database management.
-- 🚀 Building projects to develop practical experience.
-- 📚 Focused on continuous learning and problem-solving.
+- 💡 Curious about emerging technologies and innovation.
+- 💻 Exploring Python, C++, and web technologies.
+- 🧠 Building my understanding of Data Structures and Algorithms.
+- 🚀 Developing practical projects through hands-on learning.
+- 📚 Committed to continuous learning and improvement.
 
 ---
 
-### TECHNOLOGIES & TOOLS
+## TECHNOLOGIES & TOOLS
 
 **Programming Languages**
 
@@ -35,7 +39,7 @@ I'm a Computer Science and Engineering student interested in understanding how t
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-**Database & Development Tools**
+**Database & Tools**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -44,42 +48,45 @@ I'm a Computer Science and Engineering student interested in understanding how t
 
 ---
 
-### FEATURED PROJECT
+## FEATURED PROJECT
 
-#### FreshKart — Digital Commerce Platform
+### FreshKart — Digital Commerce Platform
 
-A modern e-commerce web application designed to provide a convenient online shopping experience with an integrated administration panel.
+A modern e-commerce web application featuring a customer shopping experience and an integrated administration panel.
 
 **Key Features**
 - Customer shopping interface
 - Product and category management
 - Shopping cart and checkout
-- Order management system
+- Order management
 - Cash on Delivery and demo online payment
 
-**Technology:** PHP · MySQL · HTML · CSS · JavaScript
+**Built with:** PHP, MySQL, HTML, CSS and JavaScript.
 
-🔗 **[Explore FreshKart Repository](https://github.com/vasudevsinghgit-PEC/FreshKart)**
+🔗 [View FreshKart Repository](https://github.com/vasudevsinghgit-PEC/FreshKart)
 
 ---
 
-### CURRENT LEARNING JOURNEY
+## CURRENT FOCUS
 
 - Strengthening programming fundamentals.
 - Improving logical thinking and problem-solving.
-- Understanding Data Structures and Algorithms.
-- Exploring database design and web technologies.
-- Developing projects and gaining hands-on experience.
+- Learning Data Structures and Algorithms.
+- Exploring software development technologies.
+- Building projects and gaining practical experience.
 
 ---
 
-### CONNECT
+## LET'S CONNECT
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vasudevsinghgit-PEC)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasudev-singh-9022b4458/)
 
----
+<br>
 
-<p align="center">
-  <i>Learning with curiosity. Building with purpose. Growing through experience.</i>
-</p>
+**Learning with curiosity. Building with purpose. Growing through experience.**
+
+</div>
