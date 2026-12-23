@@ -3,8 +3,7 @@
 
 # Hi, I'm Vasudev Singh 👋
 
-### CSE Student • Python Developer • Open-Source Learner
-
+### B.Tech CSE Student • Programming Enthusiast • Exploring Technology
 B.Tech Computer Science and Engineering student at **Punjab Engineering College (PEC), Chandigarh**.
 
 I’m building my programming fundamentals through practical Python projects and learning how to collaborate with the developer community.
